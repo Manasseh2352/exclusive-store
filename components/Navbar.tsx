@@ -7,7 +7,7 @@ import { HiOutlineShoppingCart } from "react-icons/hi2";
 export default function Page() {
     return (
         <>
-            <nav className="border-gray-400 border-b-2 fixed w-full z-10 top-0 bg-white">
+            <nav className="border-gray-400 border-b-2 fixed w-full z-50 top-0 bg-white">
                 {/* Tag */}
                 <div className="bg-black text-white flex justify-center items-center h-8 text-sm font-medium">
                     <div className="flex gap-2 ">
