@@ -58,7 +58,7 @@ const Flash =  [
 
 export default function Page() {
     return (
-        <div className="mx-40 mt-30 mb-20 border-b-2 border-[#7D8184] pb-12">
+        <div className="mx-10 lg:mx-40 mt-30 mb-20  border-b-2 border-[#7D8184] pb-12">
         <div className="flex gap-2 text-center items-center mb-5">
             <span className="w-5 h-10 bg-[#DB4444] rounded"></span>
             <h3 className="text-[#DB4444]">Today's</h3>

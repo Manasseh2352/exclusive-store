@@ -19,7 +19,7 @@ const categories = [
 
 export default function Page() {
     return (
-        <div className="flex mx-40">
+        <div className="flex mx-10 lg:mx-40">
            <div className="border-gray-400 border-r-2">
              <div className="mt-10">
                 {gender.map((gender, index) => (

@@ -18,10 +18,10 @@ export default function Page() {
 
                 {/* NavList */}
                 <div className="bg-white mt-10 mb-2">
-                    <div className="flex justify-between items-center mx-40">
+                    <div className="flex justify-between items-center mx-10 lg:mx-40">
                         <h1 className="text-2xl font-extrabold">Exclusive</h1>
                         {/* List */}
-                        <ul className="flex gap-10">
+                        <ul className="hidden md:flex gap-10">
                             <li>Home</li>
                             <li>Contact</li>
                             <li>About</li>
